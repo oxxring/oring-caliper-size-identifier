@@ -1,0 +1,857 @@
+{
+  "dataset": "jis_b2401_common_si",
+  "version": "1.0.0",
+  "license": "MIT",
+  "note": "Common JIS B2401 P, G, S, and V series nominal O-ring dimensions in mm for preliminary identification.",
+  "reference_url": "https://oxxring.com/pages/size-guide",
+  "count": 121,
+  "rows": [
+    {
+      "designation": "JIS-P3",
+      "standard": "JIS B2401",
+      "id_mm": 2.8,
+      "cs_mm": 1.9,
+      "od_mm": 6.6
+    },
+    {
+      "designation": "JIS-P4",
+      "standard": "JIS B2401",
+      "id_mm": 3.8,
+      "cs_mm": 1.9,
+      "od_mm": 7.6
+    },
+    {
+      "designation": "JIS-P5",
+      "standard": "JIS B2401",
+      "id_mm": 4.8,
+      "cs_mm": 1.9,
+      "od_mm": 8.6
+    },
+    {
+      "designation": "JIS-P6",
+      "standard": "JIS B2401",
+      "id_mm": 5.8,
+      "cs_mm": 1.9,
+      "od_mm": 9.6
+    },
+    {
+      "designation": "JIS-P7",
+      "standard": "JIS B2401",
+      "id_mm": 6.8,
+      "cs_mm": 1.9,
+      "od_mm": 10.6
+    },
+    {
+      "designation": "JIS-P8",
+      "standard": "JIS B2401",
+      "id_mm": 7.8,
+      "cs_mm": 1.9,
+      "od_mm": 11.6
+    },
+    {
+      "designation": "JIS-P9",
+      "standard": "JIS B2401",
+      "id_mm": 8.8,
+      "cs_mm": 1.9,
+      "od_mm": 12.6
+    },
+    {
+      "designation": "JIS-P10",
+      "standard": "JIS B2401",
+      "id_mm": 9.8,
+      "cs_mm": 1.9,
+      "od_mm": 13.6
+    },
+    {
+      "designation": "JIS-P10A",
+      "standard": "JIS B2401",
+      "id_mm": 9.8,
+      "cs_mm": 2.4,
+      "od_mm": 14.6
+    },
+    {
+      "designation": "JIS-P11",
+      "standard": "JIS B2401",
+      "id_mm": 10.8,
+      "cs_mm": 2.4,
+      "od_mm": 15.6
+    },
+    {
+      "designation": "JIS-P12",
+      "standard": "JIS B2401",
+      "id_mm": 11.8,
+      "cs_mm": 2.4,
+      "od_mm": 16.6
+    },
+    {
+      "designation": "JIS-P14",
+      "standard": "JIS B2401",
+      "id_mm": 13.8,
+      "cs_mm": 2.4,
+      "od_mm": 18.6
+    },
+    {
+      "designation": "JIS-P15",
+      "standard": "JIS B2401",
+      "id_mm": 14.8,
+      "cs_mm": 2.4,
+      "od_mm": 19.6
+    },
+    {
+      "designation": "JIS-P16",
+      "standard": "JIS B2401",
+      "id_mm": 15.8,
+      "cs_mm": 2.4,
+      "od_mm": 20.6
+    },
+    {
+      "designation": "JIS-P18",
+      "standard": "JIS B2401",
+      "id_mm": 17.8,
+      "cs_mm": 2.4,
+      "od_mm": 22.6
+    },
+    {
+      "designation": "JIS-P20",
+      "standard": "JIS B2401",
+      "id_mm": 19.8,
+      "cs_mm": 2.4,
+      "od_mm": 24.6
+    },
+    {
+      "designation": "JIS-P21",
+      "standard": "JIS B2401",
+      "id_mm": 20.8,
+      "cs_mm": 2.4,
+      "od_mm": 25.6
+    },
+    {
+      "designation": "JIS-P22",
+      "standard": "JIS B2401",
+      "id_mm": 21.8,
+      "cs_mm": 2.4,
+      "od_mm": 26.6
+    },
+    {
+      "designation": "JIS-P22A",
+      "standard": "JIS B2401",
+      "id_mm": 21.7,
+      "cs_mm": 3.5,
+      "od_mm": 28.7
+    },
+    {
+      "designation": "JIS-P24",
+      "standard": "JIS B2401",
+      "id_mm": 23.7,
+      "cs_mm": 3.5,
+      "od_mm": 30.7
+    },
+    {
+      "designation": "JIS-P25",
+      "standard": "JIS B2401",
+      "id_mm": 24.7,
+      "cs_mm": 3.5,
+      "od_mm": 31.7
+    },
+    {
+      "designation": "JIS-P26",
+      "standard": "JIS B2401",
+      "id_mm": 25.7,
+      "cs_mm": 3.5,
+      "od_mm": 32.7
+    },
+    {
+      "designation": "JIS-P28",
+      "standard": "JIS B2401",
+      "id_mm": 27.7,
+      "cs_mm": 3.5,
+      "od_mm": 34.7
+    },
+    {
+      "designation": "JIS-P29",
+      "standard": "JIS B2401",
+      "id_mm": 28.7,
+      "cs_mm": 3.5,
+      "od_mm": 35.7
+    },
+    {
+      "designation": "JIS-P30",
+      "standard": "JIS B2401",
+      "id_mm": 29.7,
+      "cs_mm": 3.5,
+      "od_mm": 36.7
+    },
+    {
+      "designation": "JIS-P32",
+      "standard": "JIS B2401",
+      "id_mm": 31.7,
+      "cs_mm": 3.5,
+      "od_mm": 38.7
+    },
+    {
+      "designation": "JIS-P34",
+      "standard": "JIS B2401",
+      "id_mm": 33.7,
+      "cs_mm": 3.5,
+      "od_mm": 40.7
+    },
+    {
+      "designation": "JIS-P35",
+      "standard": "JIS B2401",
+      "id_mm": 34.7,
+      "cs_mm": 3.5,
+      "od_mm": 41.7
+    },
+    {
+      "designation": "JIS-P36",
+      "standard": "JIS B2401",
+      "id_mm": 35.7,
+      "cs_mm": 3.5,
+      "od_mm": 42.7
+    },
+    {
+      "designation": "JIS-P38",
+      "standard": "JIS B2401",
+      "id_mm": 37.7,
+      "cs_mm": 3.5,
+      "od_mm": 44.7
+    },
+    {
+      "designation": "JIS-P40",
+      "standard": "JIS B2401",
+      "id_mm": 39.7,
+      "cs_mm": 3.5,
+      "od_mm": 46.7
+    },
+    {
+      "designation": "JIS-P42",
+      "standard": "JIS B2401",
+      "id_mm": 41.7,
+      "cs_mm": 3.5,
+      "od_mm": 48.7
+    },
+    {
+      "designation": "JIS-P44",
+      "standard": "JIS B2401",
+      "id_mm": 43.7,
+      "cs_mm": 3.5,
+      "od_mm": 50.7
+    },
+    {
+      "designation": "JIS-P45",
+      "standard": "JIS B2401",
+      "id_mm": 44.7,
+      "cs_mm": 3.5,
+      "od_mm": 51.7
+    },
+    {
+      "designation": "JIS-P46",
+      "standard": "JIS B2401",
+      "id_mm": 45.7,
+      "cs_mm": 3.5,
+      "od_mm": 52.7
+    },
+    {
+      "designation": "JIS-P48",
+      "standard": "JIS B2401",
+      "id_mm": 47.7,
+      "cs_mm": 3.5,
+      "od_mm": 54.7
+    },
+    {
+      "designation": "JIS-P49",
+      "standard": "JIS B2401",
+      "id_mm": 48.7,
+      "cs_mm": 3.5,
+      "od_mm": 55.7
+    },
+    {
+      "designation": "JIS-P50",
+      "standard": "JIS B2401",
+      "id_mm": 49.7,
+      "cs_mm": 3.5,
+      "od_mm": 56.7
+    },
+    {
+      "designation": "JIS-P50A",
+      "standard": "JIS B2401",
+      "id_mm": 49.6,
+      "cs_mm": 5.7,
+      "od_mm": 61.0
+    },
+    {
+      "designation": "JIS-P52",
+      "standard": "JIS B2401",
+      "id_mm": 51.6,
+      "cs_mm": 5.7,
+      "od_mm": 63.0
+    },
+    {
+      "designation": "JIS-P55",
+      "standard": "JIS B2401",
+      "id_mm": 54.6,
+      "cs_mm": 5.7,
+      "od_mm": 66.0
+    },
+    {
+      "designation": "JIS-P58",
+      "standard": "JIS B2401",
+      "id_mm": 57.6,
+      "cs_mm": 5.7,
+      "od_mm": 69.0
+    },
+    {
+      "designation": "JIS-P60",
+      "standard": "JIS B2401",
+      "id_mm": 59.6,
+      "cs_mm": 5.7,
+      "od_mm": 71.0
+    },
+    {
+      "designation": "JIS-P65",
+      "standard": "JIS B2401",
+      "id_mm": 64.6,
+      "cs_mm": 5.7,
+      "od_mm": 76.0
+    },
+    {
+      "designation": "JIS-P70",
+      "standard": "JIS B2401",
+      "id_mm": 69.6,
+      "cs_mm": 5.7,
+      "od_mm": 81.0
+    },
+    {
+      "designation": "JIS-P75",
+      "standard": "JIS B2401",
+      "id_mm": 74.6,
+      "cs_mm": 5.7,
+      "od_mm": 86.0
+    },
+    {
+      "designation": "JIS-P80",
+      "standard": "JIS B2401",
+      "id_mm": 79.6,
+      "cs_mm": 5.7,
+      "od_mm": 91.0
+    },
+    {
+      "designation": "JIS-P85",
+      "standard": "JIS B2401",
+      "id_mm": 84.6,
+      "cs_mm": 5.7,
+      "od_mm": 96.0
+    },
+    {
+      "designation": "JIS-P90",
+      "standard": "JIS B2401",
+      "id_mm": 89.6,
+      "cs_mm": 5.7,
+      "od_mm": 101.0
+    },
+    {
+      "designation": "JIS-P95",
+      "standard": "JIS B2401",
+      "id_mm": 94.6,
+      "cs_mm": 5.7,
+      "od_mm": 106.0
+    },
+    {
+      "designation": "JIS-P100",
+      "standard": "JIS B2401",
+      "id_mm": 99.6,
+      "cs_mm": 5.7,
+      "od_mm": 111.0
+    },
+    {
+      "designation": "JIS-P110",
+      "standard": "JIS B2401",
+      "id_mm": 109.6,
+      "cs_mm": 5.7,
+      "od_mm": 121.0
+    },
+    {
+      "designation": "JIS-P120",
+      "standard": "JIS B2401",
+      "id_mm": 119.6,
+      "cs_mm": 5.7,
+      "od_mm": 131.0
+    },
+    {
+      "designation": "JIS-P125",
+      "standard": "JIS B2401",
+      "id_mm": 124.6,
+      "cs_mm": 5.7,
+      "od_mm": 136.0
+    },
+    {
+      "designation": "JIS-P130",
+      "standard": "JIS B2401",
+      "id_mm": 129.6,
+      "cs_mm": 5.7,
+      "od_mm": 141.0
+    },
+    {
+      "designation": "JIS-P140",
+      "standard": "JIS B2401",
+      "id_mm": 139.6,
+      "cs_mm": 5.7,
+      "od_mm": 151.0
+    },
+    {
+      "designation": "JIS-P150",
+      "standard": "JIS B2401",
+      "id_mm": 149.6,
+      "cs_mm": 5.7,
+      "od_mm": 161.0
+    },
+    {
+      "designation": "JIS-P160",
+      "standard": "JIS B2401",
+      "id_mm": 159.5,
+      "cs_mm": 8.4,
+      "od_mm": 176.3
+    },
+    {
+      "designation": "JIS-P180",
+      "standard": "JIS B2401",
+      "id_mm": 179.5,
+      "cs_mm": 8.4,
+      "od_mm": 196.3
+    },
+    {
+      "designation": "JIS-P200",
+      "standard": "JIS B2401",
+      "id_mm": 199.5,
+      "cs_mm": 8.4,
+      "od_mm": 216.3
+    },
+    {
+      "designation": "JIS-G25",
+      "standard": "JIS B2401",
+      "id_mm": 24.4,
+      "cs_mm": 3.1,
+      "od_mm": 30.6
+    },
+    {
+      "designation": "JIS-G30",
+      "standard": "JIS B2401",
+      "id_mm": 29.4,
+      "cs_mm": 3.1,
+      "od_mm": 35.6
+    },
+    {
+      "designation": "JIS-G35",
+      "standard": "JIS B2401",
+      "id_mm": 34.4,
+      "cs_mm": 3.1,
+      "od_mm": 40.6
+    },
+    {
+      "designation": "JIS-G40",
+      "standard": "JIS B2401",
+      "id_mm": 39.4,
+      "cs_mm": 3.1,
+      "od_mm": 45.6
+    },
+    {
+      "designation": "JIS-G45",
+      "standard": "JIS B2401",
+      "id_mm": 44.4,
+      "cs_mm": 3.1,
+      "od_mm": 50.6
+    },
+    {
+      "designation": "JIS-G50",
+      "standard": "JIS B2401",
+      "id_mm": 49.4,
+      "cs_mm": 3.1,
+      "od_mm": 55.6
+    },
+    {
+      "designation": "JIS-G55",
+      "standard": "JIS B2401",
+      "id_mm": 54.4,
+      "cs_mm": 3.1,
+      "od_mm": 60.6
+    },
+    {
+      "designation": "JIS-G60",
+      "standard": "JIS B2401",
+      "id_mm": 59.4,
+      "cs_mm": 3.1,
+      "od_mm": 65.6
+    },
+    {
+      "designation": "JIS-G65",
+      "standard": "JIS B2401",
+      "id_mm": 64.4,
+      "cs_mm": 3.1,
+      "od_mm": 70.6
+    },
+    {
+      "designation": "JIS-G70",
+      "standard": "JIS B2401",
+      "id_mm": 69.4,
+      "cs_mm": 3.1,
+      "od_mm": 75.6
+    },
+    {
+      "designation": "JIS-G75",
+      "standard": "JIS B2401",
+      "id_mm": 74.4,
+      "cs_mm": 3.1,
+      "od_mm": 80.6
+    },
+    {
+      "designation": "JIS-G80",
+      "standard": "JIS B2401",
+      "id_mm": 79.4,
+      "cs_mm": 3.1,
+      "od_mm": 85.6
+    },
+    {
+      "designation": "JIS-G85",
+      "standard": "JIS B2401",
+      "id_mm": 84.4,
+      "cs_mm": 3.1,
+      "od_mm": 90.6
+    },
+    {
+      "designation": "JIS-G90",
+      "standard": "JIS B2401",
+      "id_mm": 89.4,
+      "cs_mm": 3.1,
+      "od_mm": 95.6
+    },
+    {
+      "designation": "JIS-G95",
+      "standard": "JIS B2401",
+      "id_mm": 94.4,
+      "cs_mm": 3.1,
+      "od_mm": 100.6
+    },
+    {
+      "designation": "JIS-G100",
+      "standard": "JIS B2401",
+      "id_mm": 99.4,
+      "cs_mm": 3.1,
+      "od_mm": 105.6
+    },
+    {
+      "designation": "JIS-G105",
+      "standard": "JIS B2401",
+      "id_mm": 104.4,
+      "cs_mm": 3.1,
+      "od_mm": 110.6
+    },
+    {
+      "designation": "JIS-G110",
+      "standard": "JIS B2401",
+      "id_mm": 109.4,
+      "cs_mm": 3.1,
+      "od_mm": 115.6
+    },
+    {
+      "designation": "JIS-G115",
+      "standard": "JIS B2401",
+      "id_mm": 114.4,
+      "cs_mm": 3.1,
+      "od_mm": 120.6
+    },
+    {
+      "designation": "JIS-G120",
+      "standard": "JIS B2401",
+      "id_mm": 119.4,
+      "cs_mm": 3.1,
+      "od_mm": 125.6
+    },
+    {
+      "designation": "JIS-G125",
+      "standard": "JIS B2401",
+      "id_mm": 124.4,
+      "cs_mm": 3.1,
+      "od_mm": 130.6
+    },
+    {
+      "designation": "JIS-G130",
+      "standard": "JIS B2401",
+      "id_mm": 129.4,
+      "cs_mm": 3.1,
+      "od_mm": 135.6
+    },
+    {
+      "designation": "JIS-G135",
+      "standard": "JIS B2401",
+      "id_mm": 134.4,
+      "cs_mm": 3.1,
+      "od_mm": 140.6
+    },
+    {
+      "designation": "JIS-G140",
+      "standard": "JIS B2401",
+      "id_mm": 139.4,
+      "cs_mm": 3.1,
+      "od_mm": 145.6
+    },
+    {
+      "designation": "JIS-G145",
+      "standard": "JIS B2401",
+      "id_mm": 144.4,
+      "cs_mm": 3.1,
+      "od_mm": 150.6
+    },
+    {
+      "designation": "JIS-G150",
+      "standard": "JIS B2401",
+      "id_mm": 149.3,
+      "cs_mm": 5.7,
+      "od_mm": 160.7
+    },
+    {
+      "designation": "JIS-S4",
+      "standard": "JIS B2401",
+      "id_mm": 3.5,
+      "cs_mm": 1.5,
+      "od_mm": 6.5
+    },
+    {
+      "designation": "JIS-S5",
+      "standard": "JIS B2401",
+      "id_mm": 4.5,
+      "cs_mm": 1.5,
+      "od_mm": 7.5
+    },
+    {
+      "designation": "JIS-S6",
+      "standard": "JIS B2401",
+      "id_mm": 5.5,
+      "cs_mm": 1.5,
+      "od_mm": 8.5
+    },
+    {
+      "designation": "JIS-S8",
+      "standard": "JIS B2401",
+      "id_mm": 7.5,
+      "cs_mm": 1.5,
+      "od_mm": 10.5
+    },
+    {
+      "designation": "JIS-S10",
+      "standard": "JIS B2401",
+      "id_mm": 9.5,
+      "cs_mm": 1.5,
+      "od_mm": 12.5
+    },
+    {
+      "designation": "JIS-S12",
+      "standard": "JIS B2401",
+      "id_mm": 11.5,
+      "cs_mm": 1.5,
+      "od_mm": 14.5
+    },
+    {
+      "designation": "JIS-S14",
+      "standard": "JIS B2401",
+      "id_mm": 13.5,
+      "cs_mm": 1.5,
+      "od_mm": 16.5
+    },
+    {
+      "designation": "JIS-S16",
+      "standard": "JIS B2401",
+      "id_mm": 15.5,
+      "cs_mm": 1.5,
+      "od_mm": 18.5
+    },
+    {
+      "designation": "JIS-S18",
+      "standard": "JIS B2401",
+      "id_mm": 17.5,
+      "cs_mm": 1.5,
+      "od_mm": 20.5
+    },
+    {
+      "designation": "JIS-S20",
+      "standard": "JIS B2401",
+      "id_mm": 19.5,
+      "cs_mm": 1.5,
+      "od_mm": 22.5
+    },
+    {
+      "designation": "JIS-S22",
+      "standard": "JIS B2401",
+      "id_mm": 21.5,
+      "cs_mm": 1.5,
+      "od_mm": 24.5
+    },
+    {
+      "designation": "JIS-S24",
+      "standard": "JIS B2401",
+      "id_mm": 23.5,
+      "cs_mm": 2.0,
+      "od_mm": 27.5
+    },
+    {
+      "designation": "JIS-S25",
+      "standard": "JIS B2401",
+      "id_mm": 24.5,
+      "cs_mm": 2.0,
+      "od_mm": 28.5
+    },
+    {
+      "designation": "JIS-S26",
+      "standard": "JIS B2401",
+      "id_mm": 25.5,
+      "cs_mm": 2.0,
+      "od_mm": 29.5
+    },
+    {
+      "designation": "JIS-S28",
+      "standard": "JIS B2401",
+      "id_mm": 27.5,
+      "cs_mm": 2.0,
+      "od_mm": 31.5
+    },
+    {
+      "designation": "JIS-S30",
+      "standard": "JIS B2401",
+      "id_mm": 29.5,
+      "cs_mm": 2.0,
+      "od_mm": 33.5
+    },
+    {
+      "designation": "JIS-S32",
+      "standard": "JIS B2401",
+      "id_mm": 31.5,
+      "cs_mm": 2.0,
+      "od_mm": 35.5
+    },
+    {
+      "designation": "JIS-S35",
+      "standard": "JIS B2401",
+      "id_mm": 34.5,
+      "cs_mm": 2.0,
+      "od_mm": 38.5
+    },
+    {
+      "designation": "JIS-S40",
+      "standard": "JIS B2401",
+      "id_mm": 39.5,
+      "cs_mm": 2.0,
+      "od_mm": 43.5
+    },
+    {
+      "designation": "JIS-S45",
+      "standard": "JIS B2401",
+      "id_mm": 44.5,
+      "cs_mm": 2.0,
+      "od_mm": 48.5
+    },
+    {
+      "designation": "JIS-S50",
+      "standard": "JIS B2401",
+      "id_mm": 49.5,
+      "cs_mm": 2.0,
+      "od_mm": 53.5
+    },
+    {
+      "designation": "JIS-S60",
+      "standard": "JIS B2401",
+      "id_mm": 59.5,
+      "cs_mm": 2.0,
+      "od_mm": 63.5
+    },
+    {
+      "designation": "JIS-S70",
+      "standard": "JIS B2401",
+      "id_mm": 69.5,
+      "cs_mm": 2.0,
+      "od_mm": 73.5
+    },
+    {
+      "designation": "JIS-S80",
+      "standard": "JIS B2401",
+      "id_mm": 79.5,
+      "cs_mm": 2.0,
+      "od_mm": 83.5
+    },
+    {
+      "designation": "JIS-S100",
+      "standard": "JIS B2401",
+      "id_mm": 99.5,
+      "cs_mm": 2.0,
+      "od_mm": 103.5
+    },
+    {
+      "designation": "JIS-V15",
+      "standard": "JIS B2401",
+      "id_mm": 14.5,
+      "cs_mm": 4.0,
+      "od_mm": 22.5
+    },
+    {
+      "designation": "JIS-V24",
+      "standard": "JIS B2401",
+      "id_mm": 23.5,
+      "cs_mm": 4.0,
+      "od_mm": 31.5
+    },
+    {
+      "designation": "JIS-V34",
+      "standard": "JIS B2401",
+      "id_mm": 33.5,
+      "cs_mm": 4.0,
+      "od_mm": 41.5
+    },
+    {
+      "designation": "JIS-V40",
+      "standard": "JIS B2401",
+      "id_mm": 39.5,
+      "cs_mm": 4.0,
+      "od_mm": 47.5
+    },
+    {
+      "designation": "JIS-V55",
+      "standard": "JIS B2401",
+      "id_mm": 54.5,
+      "cs_mm": 4.0,
+      "od_mm": 62.5
+    },
+    {
+      "designation": "JIS-V70",
+      "standard": "JIS B2401",
+      "id_mm": 69.5,
+      "cs_mm": 4.0,
+      "od_mm": 77.5
+    },
+    {
+      "designation": "JIS-V85",
+      "standard": "JIS B2401",
+      "id_mm": 84.5,
+      "cs_mm": 4.0,
+      "od_mm": 92.5
+    },
+    {
+      "designation": "JIS-V100",
+      "standard": "JIS B2401",
+      "id_mm": 99.5,
+      "cs_mm": 4.0,
+      "od_mm": 107.5
+    },
+    {
+      "designation": "JIS-V120",
+      "standard": "JIS B2401",
+      "id_mm": 119.5,
+      "cs_mm": 4.0,
+      "od_mm": 127.5
+    },
+    {
+      "designation": "JIS-V150",
+      "standard": "JIS B2401",
+      "id_mm": 148.5,
+      "cs_mm": 4.0,
+      "od_mm": 156.5
+    }
+  ]
+}

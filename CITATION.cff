@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this O-ring caliper identification toolkit in maintenance or engineering workflows, please cite it as below."
+title: "OXXRING Multi-Standard O-Ring Caliper Size Identifier (AS568, BS 1806, ISO 3601, JIS B2401)"
+version: "1.0.0"
+date-released: "2026-12-21"
+license: "MIT"
+url: "https://github.com/oxxring/oring-caliper-size-identifier"
+repository-code: "https://github.com/oxxring/oring-caliper-size-identifier"
+authors:
+  - name: "OXXRING Technical Applications Team"
+    affiliation: "OXXRING (Sichuangda Technology Limited)"
+keywords:
+  - "o-ring"
+  - "as568"
+  - "iso-3601"
+  - "jis-b2401"
+  - "bs-1806"

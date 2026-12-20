@@ -1,0 +1,39 @@
+{
+  "title": "OXXRING Multi-Standard O-Ring Caliper Size Identifier (SAE AS568, BS 1806, ISO 3601 Metric & JIS B2401)",
+  "description": "Open-source Python CLI and 100% offline browser tool for reverse-identifying unknown O-rings from vernier caliper measurements (ID+CS or OD+CS, mm or inches) across 618 standard nominal sizes (394 SAE AS568 / BS 1806, 103 ISO 3601 Metric, and 121 JIS B2401 P/G/S/V sizes) with worn-seal cross-section compensation and ISO 3601-1 Class B dimensional tolerance verification.",
+  "upload_type": "software",
+  "license": "mit",
+  "creators": [
+    {
+      "name": "OXXRING Technical Applications Team",
+      "affiliation": "OXXRING (Sichuangda Technology Limited)"
+    }
+  ],
+  "keywords": [
+    "O-ring",
+    "AS568",
+    "ISO 3601",
+    "JIS B2401",
+    "BS 1806",
+    "caliper",
+    "maintenance engineering",
+    "dimensional tolerance"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://oxxring.com/pages/size-guide",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://oxxring.com/collections/as568-o-rings",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://oxxring.github.io/tools/caliper-identifier/",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ]
+}

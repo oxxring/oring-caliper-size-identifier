@@ -528,12 +528,31 @@
       document.querySelectorAll(".copy-btn").forEach(btn => {
         btn.addEventListener("click", () => {
           const txt = btn.getAttribute("data-spec");
-          if (navigator.clipboard) navigator.clipboard.writeText(txt).catch(() => {});
-          const orig = btn.textContent;
-          btn.textContent = "Copied!";
-          setTimeout(() => { btn.textContent = orig; }, 1200);
+          const done = () => {
+            const orig = btn.textContent;
+            btn.textContent = "Copied!";
+            setTimeout(() => { btn.textContent = orig; }, 1200);
+          };
+          if (navigator.clipboard && window.isSecureContext) {
+            navigator.clipboard.writeText(txt).then(done).catch(() => fallbackCopy(txt, done));
+          } else {
+            fallbackCopy(txt, done);
+          }
         });
       });
+    }
+
+    function fallbackCopy(text, cb) {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.focus();
+      ta.select();
+      try { document.execCommand("copy"); } catch (_) {}
+      document.body.removeChild(ta);
+      if (cb) cb();
     }
 
     document.getElementById("unitMm").addEventListener("click", () => {
@@ -551,8 +570,8 @@
     document.getElementById("unitIn").addEventListener("click", () => {
       if (unit === "in") return;
       unit = "in";
-      diaInput.value = (+diaInput.value / 25.4).toFixed(3);
-      csInput.value = (+csInput.value / 25.4).toFixed(3);
+      diaInput.value = (+diaInput.value / 25.4).toFixed(4);
+      csInput.value = (+csInput.value / 25.4).toFixed(4);
       document.getElementById("unitIn").classList.add("active");
       document.getElementById("unitMm").classList.remove("active");
       document.getElementById("diaUnitTag").textContent = "in";
@@ -563,7 +582,7 @@
     document.getElementById("modeId").addEventListener("click", () => {
       if (mode === "id") return;
       mode = "id";
-      diaInput.value = Math.max(0.5, +diaInput.value - 2 * (+csInput.value)).toFixed(unit === "in" ? 3 : 2);
+      diaInput.value = Math.max(0.01, +diaInput.value - 2 * (+csInput.value)).toFixed(unit === "in" ? 4 : 2);
       document.getElementById("modeId").classList.add("active");
       document.getElementById("modeOd").classList.remove("active");
       document.getElementById("diaLabel").textContent = "Inside Diameter (ID)";
@@ -573,7 +592,7 @@
     document.getElementById("modeOd").addEventListener("click", () => {
       if (mode === "od") return;
       mode = "od";
-      diaInput.value = (+diaInput.value + 2 * (+csInput.value)).toFixed(unit === "in" ? 3 : 2);
+      diaInput.value = (+diaInput.value + 2 * (+csInput.value)).toFixed(unit === "in" ? 4 : 2);
       document.getElementById("modeOd").classList.add("active");
       document.getElementById("modeId").classList.remove("active");
       document.getElementById("diaLabel").textContent = "Outside Diameter (OD)";
@@ -595,8 +614,8 @@
         const csMm = parseFloat(btn.getAttribute("data-cs"));
         const scale = unit === "in" ? 1 / 25.4 : 1;
         const valDia = mode === "id" ? idMm : (idMm + 2 * csMm);
-        diaInput.value = (valDia * scale).toFixed(unit === "in" ? 3 : 2);
-        csInput.value = (csMm * scale).toFixed(unit === "in" ? 3 : 2);
+        diaInput.value = (valDia * scale).toFixed(unit === "in" ? 4 : 2);
+        csInput.value = (csMm * scale).toFixed(unit === "in" ? 4 : 2);
         wearSlider.value = btn.textContent.includes("Worn") ? "2" : "0";
         render();
       });
